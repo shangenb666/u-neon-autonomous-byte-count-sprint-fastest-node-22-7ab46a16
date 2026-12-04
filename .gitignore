@@ -1,0 +1,7 @@
+# make.fun kit (downloaded, not part of the entry)
+u-neon-autonomous-byte-count-sprint-fastest-node-22-7ab46a16-kit/
+# local test outputs
+out/
+# editor and OS clutter
+*.swp
+.DS_Store
